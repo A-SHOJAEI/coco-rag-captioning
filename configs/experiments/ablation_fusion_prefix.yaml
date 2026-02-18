@@ -1,0 +1,8 @@
+name: ablation_fusion_prefix
+retrieval:
+  enabled: true
+  k: 5
+  fusion: prefix
+hallucination_penalty:
+  enabled: true
+  weight: 0.05

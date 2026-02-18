@@ -1,0 +1,21 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.pt
+*.npy
+
+# Outputs
+data/
+checkpoints/
+artifacts/results.json
+artifacts/report.md
+artifacts/trained_checkpoints.json
+
+# Editors/OS
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+name: baseline
+retrieval:
+  enabled: false
+  k: 0
+  fusion: gated_cross_attention
+hallucination_penalty:
+  enabled: true
+  weight: 0.05

@@ -1,0 +1,8 @@
+name: ablation_retrieval_k20
+retrieval:
+  enabled: true
+  k: 20
+  fusion: gated_cross_attention
+hallucination_penalty:
+  enabled: true
+  weight: 0.05

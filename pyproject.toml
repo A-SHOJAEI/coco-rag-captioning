@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coco-rag-captioning"
+version = "0.1.0"
+description = "Grounded retrieval-augmented image captioning on MS COCO"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Research Autopilot User"}]
+dependencies = []
+
+[project.scripts]
+coco-rag = "coco_rag.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
